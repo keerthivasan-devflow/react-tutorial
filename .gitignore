@@ -1,0 +1,13 @@
+# React
+node_modules
+coverage
+
+# React Explore Folder
+react-dev/.parcel-cache
+react-dev/dist
+notes/CORS.md
+notes/monolithic.md
+notes/microservice.md
+dist/
+build/
+.env

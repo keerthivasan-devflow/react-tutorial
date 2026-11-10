@@ -1,0 +1,23 @@
+{
+  "name": "react-styled",
+  "version": "1.0.0",
+  "description": "Fast, expressive styling for React. Server components, client components, streaming SSR, React Native, all one API.",
+  "scripts": {
+    "start": "npx parcel ./public/index.html --port 8000 --open",
+    "test": "jest"
+  },
+  "keywords": [
+    "react-styled-components",
+    "react-material-ui"
+  ],
+  "author": "keerthivasan mani",
+  "license": "ISC",
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "styled-components": "^6.5.3"
+  }
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../index.css" />
+    <title>React Fundamentals</title>
+  </head>
+  <body>
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.development.js"
+    ></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+    ></script>
+
+    <!-- Example 1: Write a Hello World - Plain HTML Elements -->
+    <div id="sub-domain">
+      <h1>Hello World From Plain HTML Elements</h1>
+    </div>
+
+    <!-- Example 2: Write a Hello World - Javascript -->
+    <script>
+      let heading = document.createElement("h1");
+      heading.textContent = "Hello World From Javascript";
+
+      let rootElement = document.getElementById("sub-domain");
+      rootElement.appendChild(heading);
+    </script>
+
+    <!-- Example 3: Write a Hello World - React -->
+    <script>
+      const header = React.createElement("h1", {}, "Hello World From React");
+      const root = ReactDOM.createRoot(document.getElementById("sub-domain"));
+      root.render(header);
+    </script>
+  </body>
+</html>
