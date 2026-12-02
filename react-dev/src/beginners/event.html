@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Handling</title>
+  </head>
+  <body>
+    <!-- Example 1: Inline attribute -->
+    <button
+      id="btn"
+      onclick="alert('First Inline-Click Execution')"
+    >
+      Alert
+    </button>
+
+    <!-- Example 2: Inline-Property -->
+    <button type="button" id="button">Click OK</button>
+
+    <script>
+      const button = document.getElementById("button");
+
+      button.onclick = function () {
+        console.log("First inline-property!");
+      };
+
+      button.onclick = function () {
+        console.log("Second inline-property!");
+      };
+    </script>
+  </body>
+</html>
